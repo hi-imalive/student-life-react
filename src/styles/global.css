@@ -1,0 +1,114 @@
+@font-face {
+    font-family: 'KGPerfectPenmanship';
+    src: url('../assets/fonts/KGPerfectPenmanship.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Magic Vintage';
+    src: url('../assets/fonts/Magic Vintage TTF.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'moghul';
+    src: url('../assets/fonts/Moghul.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Super Malibu';
+    src: url('../assets/fonts/Super Malibu.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/* Reset and base styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+
+/* Animation keyframes */
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bgBleed {
+    0% {
+        transform: scale(1.2);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* Utility classes */
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.fade-in:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.fade-in:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.fade-in:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.fade-in:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.fade-in:nth-child(5) {
+    animation-delay: 1s;
+}
+
+.kg-penmanship {
+    font-family: 'KGPerfectPenmanship', cursive, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.magic-vintage-desc {
+    font-family: 'Magic Vintage', serif, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.moghul-desc {
+    font-family: 'moghul', serif, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.super-malibu {
+    font-family: 'Super Malibu', cursive, sans-serif;
+    letter-spacing: 1px;
+}

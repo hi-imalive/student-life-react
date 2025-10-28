@@ -1,0 +1,29 @@
+.feature-card {
+    flex: 1 1 260px;
+    min-width: 260px;
+    max-width: 340px;
+    background: rgba(255, 255, 255, 0.60);
+    color: #234;
+    border-radius: 1.2rem;
+    padding: 2rem 1.2rem;
+    box-shadow: 0 2px 12px rgba(34, 34, 34, 0.2);
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+    text-decoration: underline;
+}
+
+.feature-card p {
+    color: rgb(0, 0, 0);
+    margin-bottom: 1.2rem;
+}
+
+.feature-card a {
+    font-weight: 600;
+    text-decoration: underline;
+}
